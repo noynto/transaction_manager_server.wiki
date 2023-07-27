@@ -1,6 +1,9 @@
 ```mermaid
 
 classDiagram
+
+Transaction -- Category
+
 class Transaction{
 +Integer identifier
 +String label
@@ -8,6 +11,13 @@ class Transaction{
 +LocalDate actionDate
 +LocalDate effectiveDate
 +BigDecimal amount
++Category category
+}
+
+class Category{
++Integer identifier
++String key
++String value
 }
 
 ```

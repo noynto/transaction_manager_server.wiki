@@ -6,7 +6,7 @@ Transaction "1..*" -- "1" Category
 Account "1" -- "1..*" Transaction
 Account "1..*" -- "1" Currency
 Transaction "1..*" -- "1" User
-Account "1..*" -- "1" Account
+Account "1..*" -- "1" User
 
 class Transaction{
 -Integer identifier

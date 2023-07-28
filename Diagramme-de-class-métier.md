@@ -2,8 +2,9 @@
 
 classDiagram
 
-Transaction "1" -- "1..*" Category
+Transaction "1..*" -- "1" Category
 Account "1" -- "1..*" Transaction
+Account "1..*" -- "1" Currency
 
 class Transaction{
 -Integer identifier
@@ -25,6 +26,12 @@ class Account{
 -String label
 -String number
 -BigDecimal balance
+}
+
+class Currency{
+-Integer identifier
+-String code
+-String value
 }
 
 ```

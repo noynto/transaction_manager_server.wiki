@@ -2,7 +2,7 @@
 
 classDiagram
 
-Transaction -- Category
+Transaction "1" -- "1..* Category
 
 class Transaction{
 +Integer identifier

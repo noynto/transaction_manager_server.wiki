@@ -42,7 +42,6 @@ class User{
 -Integer identifier
 -String fullName
 -String eMailAddress
--String providerIdentifier
 }
 
 class Provider {

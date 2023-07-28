@@ -5,6 +5,8 @@ classDiagram
 Transaction "1..*" -- "1" Category
 Account "1" -- "1..*" Transaction
 Account "1..*" -- "1" Currency
+Transaction "1..*" -- "1" User
+Account "1..*" -- "1" Account
 
 class Transaction{
 -Integer identifier
@@ -32,6 +34,13 @@ class Currency{
 -Integer identifier
 -String code
 -String value
+}
+
+class User{
+-Integer identifier
+-String fullName
+-String eMailAddress
+-String providerIdentifier
 }
 
 ```

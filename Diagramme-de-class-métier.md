@@ -42,6 +42,7 @@ class User{
 -Integer identifier
 -String fullName
 -String eMailAddress
+-String pictureUrl
 }
 
 class Provider {

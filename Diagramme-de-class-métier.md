@@ -2,9 +2,9 @@
 
 classDiagram
 
-Transaction "0..n" -- "1" Category
-Account "1" -- "0..n" Transaction
-Account "0..n" -- "1" Currency
+Transaction "0..n" -- "0..1" Category
+Account "0..1" -- "0..n" Transaction
+Account "0..n" -- "0..1" Currency
 Transaction "0..n" -- "1" User
 Account "0..n" -- "1" User
 

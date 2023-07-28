@@ -7,7 +7,8 @@ Account "0..1" -- "0..n" Transaction
 Account "0..n" -- "0..1" Currency
 Transaction "0..n" -- "1" User
 Account "0..n" -- "1" User
-User "0..n" -- "1" Provider
+Link "0..n" -- "1" Provider
+Link "1" -- "1" User
 
 class Transaction{
 -Integer identifier
@@ -48,6 +49,11 @@ class Provider {
 -Integer identifier
 -String issuerUrl
 -String key
+}
+
+class Link{
+-Integer identifier
+-String providerIdentifier
 }
 
 ```

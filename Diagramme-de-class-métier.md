@@ -43,6 +43,7 @@ class User{
 -String fullName
 -String eMailAddress
 -String pictureUrl
+-Locale locale
 }
 
 class Provider {

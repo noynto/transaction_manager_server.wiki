@@ -2,11 +2,11 @@
 
 classDiagram
 
-Transaction "1..*" -- "1" Category
-Account "1" -- "1..*" Transaction
-Account "1..*" -- "1" Currency
-Transaction "1..*" -- "1" User
-Account "1..*" -- "1" User
+Transaction "0..n" -- "1" Category
+Account "1" -- "0..n" Transaction
+Account "0..n" -- "1" Currency
+Transaction "0..n" -- "1" User
+Account "0..n" -- "1" User
 
 class Transaction{
 -Integer identifier
